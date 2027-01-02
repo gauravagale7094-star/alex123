@@ -1,3 +1,9 @@
 body{
-    background-color: rgb(55, 163, 150);
+    background-color: pink;
+}
+td{
+    border: 2px solid black;
+}
+table{
+    border: 3px solid black;
 }
